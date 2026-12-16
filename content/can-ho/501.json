@@ -1,0 +1,32 @@
+{
+  "id": "501",
+  "order": 1,
+  "name": "Căn 501 · 2 phòng ngủ cho 6 khách",
+  "short": "Căn 2 phòng ngủ rộng nhất, 2 phòng tắm, máy chiếu phòng khách, hợp gia đình và nhóm bạn.",
+  "type": "2 phòng ngủ",
+  "guests": 6,
+  "guestsNote": "tối đa 6 khách",
+  "bedrooms": 2,
+  "beds": "3 giường",
+  "bathrooms": 2,
+  "bestFor": "Gia đình nhiều thế hệ, nhóm bạn",
+  "rating": { "score": "5,0", "count": 3, "source": "Airbnb" },
+  "description": [
+    "Căn hộ hiện đại với không gian ấm cúng và view núi Sa Pa. Hai phòng ngủ riêng biệt, hai phòng tắm, phòng khách có máy chiếu màn hình lớn để cả nhà xem phim, bàn ăn cho cả nhóm và bếp từ đầy đủ dụng cụ.",
+    "Vị trí thuận tiện để đi Nhà thờ Đá, Sun Plaza, chợ đêm và các điểm check‑in nổi tiếng. Căn phù hợp cho gia đình, nhóm bạn hoặc khách công tác cần không gian rộng."
+  ],
+  "amenities": ["View núi", "2 phòng tắm", "Máy chiếu phòng khách", "Bếp từ đủ dụng cụ", "Tủ lạnh lớn", "Máy giặt", "Bình nóng lạnh", "Wi‑Fi tốc độ cao", "Điều hoà 2 chiều", "Thang máy", "Đỗ xe miễn phí", "Tự nhận phòng"],
+  "photos": [
+    { "img": "501/01", "alt": "Phòng khách căn 501 nhìn ra núi" },
+    { "img": "501/02", "alt": "Máy chiếu và ban công căn 501" },
+    { "img": "501/03", "alt": "Bàn ăn và phòng khách căn 501" },
+    { "img": "501/04", "alt": "Toàn cảnh phòng khách liền bếp căn 501" },
+    { "img": "501/05", "alt": "Phòng ngủ view núi căn 501" },
+    { "img": "501/06", "alt": "Phòng ngủ cửa kính lớn căn 501" },
+    { "img": "501/07", "alt": "Phòng ngủ thứ hai căn 501" },
+    { "img": "501/08", "alt": "Phòng ngủ có cửa sổ lớn căn 501" },
+    { "img": "501/09", "alt": "Bếp và bàn ăn căn 501" },
+    { "img": "501/10", "alt": "Giường và tủ quần áo căn 501" }
+  ],
+  "channels": { "airbnb": "https://www.airbnb.com.vn/rooms/1693817418593365321", "booking": "", "agoda": "" }
+}

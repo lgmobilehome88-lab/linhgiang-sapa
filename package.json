@@ -1,0 +1,14 @@
+{
+  "name": "linhgiang-irista-hill-sapa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website giới thiệu và nhận đặt phòng căn hộ Linh Giang Irista Hill Sapa",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs --preview",
+    "images": "python3 scripts/optimize-images.py",
+    "serve": "node scripts/build.mjs && python3 -m http.server 8080 -d dist"
+  },
+  "engines": { "node": ">=20" }
+}

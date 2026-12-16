@@ -1,0 +1,9 @@
+{
+  "name": "Linh Giang Irista Hill Sapa",
+  "short_name": "Linh Giang Sapa",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#16332a",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

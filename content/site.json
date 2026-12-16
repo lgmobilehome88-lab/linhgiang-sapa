@@ -1,0 +1,74 @@
+{
+  "name": "Linh Giang Irista Hill Sapa",
+  "brand": "Linh Giang Luxury",
+  "tagline": "Căn hộ view núi tại Irista Hill, Sa Pa",
+  "description": "Thuê căn hộ 1 và 2 phòng ngủ view núi tại toà Irista Hill, Sa Pa. Bếp riêng, máy giặt, Wi‑Fi nhanh, đỗ xe miễn phí, tự nhận phòng. Đặt trực tiếp rẻ hơn đặt qua ứng dụng.",
+  "baseUrl": "https://lgmobilehome88-lab.github.io/linhgiang-sapa",
+  "lang": "vi",
+  "locale": "vi_VN",
+  "checkIn": "13:00",
+  "checkOut": "11:00",
+  "address": {
+    "street": "Toà Irista Hill, đường Điện Biên Phủ",
+    "locality": "Sa Pa",
+    "region": "Lào Cai",
+    "country": "VN",
+    "full": "Toà Irista Hill, đường Điện Biên Phủ, Sa Pa, Lào Cai"
+  },
+  "mapQuery": "Irista Hill Sapa",
+  "contact": {
+    "manager": "Chu Thị Thuý Hằng",
+    "zalo": "0832838666",
+    "zaloDisplay": "0832 838 666",
+    "hotline": "0333222666",
+    "hotlineDisplay": "0333 222 666",
+    "messenger": "https://m.me/61590330301464",
+    "facebook": "https://www.facebook.com/profile.php?id=61590330301464",
+    "email": ""
+  },
+  "social": [
+    { "name": "Facebook", "url": "https://www.facebook.com/profile.php?id=61590330301464" },
+    { "name": "Instagram", "url": "https://www.instagram.com/dung.tomy_88/" }
+  ],
+  "nav": [
+    { "label": "Căn hộ", "href": "#can-ho", "page": "" },
+    { "label": "Vị trí", "href": "#vi-tri", "page": "" },
+    { "label": "Cẩm nang Sa Pa", "page": "cam-nang/" },
+    { "label": "Liên hệ", "page": "lien-he/" }
+  ],
+  "heroImage": "809/01",
+  "buildingPhotos": [
+    { "img": "toa-nha/01-bien-may", "alt": "Biển mây nhìn từ khu Irista Hill, Sa Pa" },
+    { "img": "toa-nha/02-toa-nha", "alt": "Toà căn hộ Irista Hill Sa Pa" },
+    { "img": "toa-nha/03-sanh", "alt": "Sảnh chờ toà Irista Hill" },
+    { "img": "toa-nha/04-le-tan", "alt": "Quầy lễ tân Irista Hill Sapa" },
+    { "img": "toa-nha/05-view-thung-lung", "alt": "Thung lũng Sa Pa nhìn từ toà nhà" }
+  ],
+  "highlights": [
+    { "title": "View núi Hoàng Liên", "text": "Cửa kính lớn, ban công nhìn ra đồi núi và biển mây Sa Pa." },
+    { "title": "Bếp riêng, máy giặt", "text": "Nấu ăn như ở nhà, giặt đồ thoải mái khi ở dài ngày." },
+    { "title": "Tự nhận phòng", "text": "Nhận phòng bằng hộp khoá, không phải chờ đợi." },
+    { "title": "Đỗ xe miễn phí", "text": "Chỗ đỗ xe trong khuôn viên, toà nhà có thang máy." },
+    { "title": "Wi‑Fi tốc độ cao", "text": "Có góc làm việc, phù hợp khách công tác." },
+    { "title": "Đặt trực tiếp rẻ hơn", "text": "Liên hệ thẳng qua Zalo hoặc Messenger để có giá tốt hơn ứng dụng." }
+  ],
+  "distances": [
+    { "place": "Bảo tàng Sa Pa", "time": "khoảng 10 phút đi bộ" },
+    { "place": "Trung tâm thị trấn, Nhà thờ Đá", "time": "khoảng 15 phút đi bộ (đường dốc) hoặc vài phút đi xe" },
+    { "place": "Chợ đêm, Sun Plaza", "time": "vài phút đi xe" }
+  ],
+  "reviews": [
+    { "name": "Derik", "from": "Praha, Séc", "unit": "809", "text": "Căn hộ mới, cực kỳ sạch sẽ, rất yên tĩnh vào ban đêm, đồ đạc đều mới. Chủ nhà rất chủ động và phản hồi nhanh." },
+    { "name": "Hacer", "from": "Khách Airbnb", "unit": "809", "text": "Bạn sẽ thấy thoải mái như ở nhà mình. Chủ nhà rất tận tình, có vấn đề gì cũng xử lý trong vòng 5 phút." },
+    { "name": "Prateek", "from": "Khách Airbnb", "unit": "809", "text": "Căn hộ rất ấm cúng và sạch sẽ. Chủ nhà phản hồi rất nhanh. Chúng tôi muốn quay lại mỗi khi đến Sa Pa." },
+    { "name": "Mikhail", "from": "Yerevan, Armenia", "unit": "809", "text": "Một tuần tuyệt vời. Căn hộ rất yên tĩnh và ấm cúng, tôi muốn ở lâu hơn nữa." }
+  ],
+  "faq": [
+    { "q": "Giờ nhận phòng và trả phòng là mấy giờ?", "a": "Nhận phòng từ 13:00, trả phòng trước 11:00. Cần nhận sớm hoặc trả muộn, bạn nhắn trước để chúng tôi kiểm tra lịch và hỗ trợ." },
+    { "q": "Đặt trực tiếp có rẻ hơn đặt qua Airbnb, Booking, Agoda không?", "a": "Có. Đặt trực tiếp qua Zalo, điện thoại hoặc Messenger không mất phí ứng dụng nên giá tốt hơn. Nhắn ngày đi và số khách để được báo giá." },
+    { "q": "Có chỗ đỗ xe không?", "a": "Có chỗ đỗ xe miễn phí trong khuôn viên toà Irista Hill. Toà nhà có thang máy." },
+    { "q": "Khai báo lưu trú như thế nào?", "a": "Khi đến, lễ tân toà nhà chụp giấy tờ tuỳ thân và khai báo lưu trú giúp bạn theo quy định." },
+    { "q": "Có được hút thuốc trong căn hộ không?", "a": "Không hút thuốc trong nhà. Bạn có thể hút thuốc ở ban công." },
+    { "q": "Căn nào phù hợp gia đình đông người?", "a": "Căn 501 có 2 phòng ngủ, 2 phòng tắm, ở tối đa 6 khách. Các căn 707 và 708 có 2 phòng ngủ cho 4 khách, căn 809 có 1 phòng ngủ cho 2 người lớn và 1 trẻ em." }
+  ]
+}

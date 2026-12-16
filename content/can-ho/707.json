@@ -1,0 +1,32 @@
+{
+  "id": "707",
+  "order": 2,
+  "name": "Căn 707 · 2 phòng ngủ có ban công",
+  "short": "Căn 2 phòng ngủ, 2 phòng tắm, ban công nhìn đồi xanh, máy giặt riêng.",
+  "type": "2 phòng ngủ",
+  "guests": 4,
+  "guestsNote": "tối đa 4 khách",
+  "bedrooms": 2,
+  "beds": "2 giường",
+  "bathrooms": 2,
+  "bestFor": "Gia đình nhỏ, hai cặp đôi",
+  "rating": { "score": "5,0", "count": 15, "source": "Airbnb" },
+  "description": [
+    "Căn hộ 2 phòng ngủ đầy đủ tiện nghi, phù hợp gia đình, nhóm bạn hoặc khách ở dài ngày. Hai phòng ngủ riêng, hai phòng tắm kính, phòng khách rộng với sofa mây và bàn ăn gỗ cho cả nhóm.",
+    "Ban công riêng nhìn ra đồi núi, có máy giặt. Bếp đầy đủ để nấu những bữa cơm ấm áp trong những ngày Sa Pa se lạnh."
+  ],
+  "amenities": ["Ban công view đồi", "2 phòng tắm", "Bếp đủ dụng cụ", "Tủ lạnh", "Máy giặt", "Bình nóng lạnh", "Wi‑Fi tốc độ cao", "Smart TV", "Điều hoà 2 chiều", "Thang máy", "Đỗ xe miễn phí", "Tự nhận phòng"],
+  "photos": [
+    { "img": "707/01", "alt": "Phòng khách căn 707 Irista Hill" },
+    { "img": "707/02", "alt": "Phòng khách và ban công căn 707" },
+    { "img": "707/03", "alt": "Mây núi nhìn từ ban công căn 707" },
+    { "img": "707/04", "alt": "Ban công căn 707 nhìn ra đồi xanh" },
+    { "img": "707/05", "alt": "Bếp căn 707" },
+    { "img": "707/06", "alt": "Bàn ăn gỗ căn 707" },
+    { "img": "707/07", "alt": "Phòng ngủ căn 707" },
+    { "img": "707/08", "alt": "Ban công có máy giặt căn 707" },
+    { "img": "707/09", "alt": "Phòng tắm kính căn 707" },
+    { "img": "707/10", "alt": "Tủ quần áo và phòng tắm căn 707" }
+  ],
+  "channels": { "airbnb": "https://www.airbnb.com.vn/rooms/1695748754366507850", "booking": "", "agoda": "" }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "708",
+  "order": 3,
+  "name": "Căn 708 · 2 phòng ngủ ấm áp",
+  "short": "Căn 2 phòng ngủ trang trí thổ cẩm Tây Bắc, ban công view núi, gần trung tâm.",
+  "type": "2 phòng ngủ",
+  "guests": 4,
+  "guestsNote": "tối đa 4 khách",
+  "bedrooms": 2,
+  "beds": "2 giường",
+  "bathrooms": 2,
+  "bestFor": "Gia đình nhỏ, nhóm bạn",
+  "rating": { "score": "4,7", "count": 10, "source": "Airbnb" },
+  "description": [
+    "Căn hộ hiện đại với tầm nhìn hướng núi và không gian yên tĩnh. Hai phòng ngủ, hai phòng tắm, phòng khách rộng trang trí thổ cẩm Tây Bắc, bếp đầy đủ, máy giặt, ban công và Wi‑Fi tốc độ cao.",
+    "Từ căn hộ, bạn dễ dàng di chuyển đến Nhà thờ Đá, Sun Plaza và các điểm tham quan nổi tiếng của Sa Pa."
+  ],
+  "amenities": ["Ban công view núi", "2 phòng tắm", "Bếp đủ dụng cụ", "Tủ lạnh", "Máy giặt", "Bình nóng lạnh", "Wi‑Fi tốc độ cao", "Smart TV", "Điều hoà 2 chiều", "Thang máy", "Đỗ xe miễn phí", "Tự nhận phòng"],
+  "photos": [
+    { "img": "708/01", "alt": "Phòng khách và bàn ăn căn 708" },
+    { "img": "708/02", "alt": "Phòng ngủ view đồi căn 708" },
+    { "img": "708/03", "alt": "Góc TV phòng khách căn 708" },
+    { "img": "708/04", "alt": "Sofa thổ cẩm căn 708" },
+    { "img": "708/05", "alt": "Phòng ngủ thứ hai căn 708" },
+    { "img": "708/06", "alt": "Bàn ăn căn 708" },
+    { "img": "708/07", "alt": "Bếp căn 708" },
+    { "img": "708/08", "alt": "Toàn cảnh phòng khách căn 708" },
+    { "img": "708/09", "alt": "Phòng ngủ có tủ quần áo căn 708" },
+    { "img": "708/10", "alt": "Hành lang và tủ lạnh căn 708" }
+  ],
+  "channels": { "airbnb": "https://www.airbnb.com.vn/rooms/1737895507733604280", "booking": "", "agoda": "" }
+}

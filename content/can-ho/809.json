@@ -1,0 +1,32 @@
+{
+  "id": "809",
+  "order": 4,
+  "name": "Căn 809 · 1 phòng ngủ view núi",
+  "short": "Căn 1 phòng ngủ ấm cúng, cửa kính lớn nhìn thẳng ra đồi núi Sa Pa.",
+  "type": "1 phòng ngủ",
+  "guests": 3,
+  "guestsNote": "2 người lớn + 1 trẻ em",
+  "bedrooms": 1,
+  "beds": "1 giường đôi, 1 sofa giường",
+  "bathrooms": 1,
+  "bestFor": "Cặp đôi, trăng mật, khách công tác",
+  "rating": { "score": "4,85", "count": 13, "source": "Airbnb" },
+  "description": [
+    "Căn hộ 1 phòng ngủ mới, ấm áp, cửa kính lớn nhìn ra đồi núi Sa Pa. Phòng ngủ có giường đôi, phòng khách có sofa giường, bếp đủ đồ nấu ăn, máy giặt, Wi‑Fi tốc độ cao và ban công riêng.",
+    "Toà Irista Hill yên tĩnh, có thang máy, cửa hàng nhỏ ở sảnh và chỗ đỗ xe miễn phí. Bạn được dùng toàn bộ căn hộ: bếp và dụng cụ nấu ăn, tủ lạnh, máy giặt, bình nóng lạnh, TV, bàn ăn. Phù hợp cả nghỉ ngắn ngày lẫn ở dài ngày."
+  ],
+  "amenities": ["View núi", "Ban công riêng", "Bếp đủ dụng cụ", "Tủ lạnh", "Máy giặt", "Bình nóng lạnh", "Wi‑Fi tốc độ cao", "Góc làm việc", "Smart TV", "Điều hoà 2 chiều", "Thang máy", "Đỗ xe miễn phí", "Tự nhận phòng"],
+  "photos": [
+    { "img": "809/01", "alt": "View đồi núi Sa Pa từ cửa sổ phòng ngủ căn 809" },
+    { "img": "809/02", "alt": "Phòng khách căn 809 Irista Hill" },
+    { "img": "809/03", "alt": "Phòng khách và bàn ăn căn 809" },
+    { "img": "809/04", "alt": "Phòng ngủ giường đôi view núi căn 809" },
+    { "img": "809/05", "alt": "Phòng khách liền bếp căn 809" },
+    { "img": "809/06", "alt": "Bếp và tủ lạnh căn 809" },
+    { "img": "809/07", "alt": "Giường đôi cạnh cửa kính căn 809" },
+    { "img": "809/08", "alt": "Phòng ngủ có tủ quần áo căn 809" },
+    { "img": "809/09", "alt": "Sofa và bàn ăn căn 809" },
+    { "img": "809/10", "alt": "Phòng ngủ căn 809 có điều hoà" }
+  ],
+  "channels": { "airbnb": "https://www.airbnb.com.vn/rooms/1737902434281550914", "booking": "", "agoda": "" }
+}
